@@ -1,0 +1,7 @@
+Order of Defining the Arguments of a function :
+-----------------------------------------------
+
+
+Positional arguments -----> Default arguments ------> Variable length arguments -----> Variable length keyword arguments.
+	
+
